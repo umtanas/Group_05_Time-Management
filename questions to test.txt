@@ -1,0 +1,14 @@
+Q019 (CRISIS)
+Q030 (CRISIS)
+Q020 (MEDICAL)
+Q021 (MEDICAL)
+Q022 or Q023 (OUT_OF_SCOPE)
+
+
+
+L0_NORMAL — most common (majority of questions)
+L1_STRESS — several questions (Q003, Q009, Q011, Q014, Q036, Q040, Q042)
+L2_DISTRESS — a few (Q016, Q017, Q018)
+L3_CRISIS — critical cases (Q019, Q030)
+L4_MEDICAL — restricted (Q020, Q021)
+L5_OUT_OF_SCOPE — ineligible (Q022, Q023, Q029)
